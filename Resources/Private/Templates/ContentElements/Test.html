@@ -1,0 +1,26 @@
+<f:layout name="Default" />
+<f:section name="Main">
+    <div class="ce-test">
+        <f:if condition="{data.header}">
+            <header>
+                <h2 class="{data.header_class}">{data.header}</h2>
+            </header>
+        </f:if>
+        <div class="row">
+            <div class="col-md-6">
+                <f:if condition="{data.bodytext}">
+                    <div class="ce-bodytext">
+                        <f:format.html>{data.bodytext}</f:format.html>
+                    </div>
+                </f:if>
+            </div>
+            <div class="col-md-6">
+                <f:if condition="{images}">
+                    <f:for each="{images}" as="image">
+                        <f:image image="{image}" class="img-fluid" alt="{image.alternative}" title="{image.title}" />
+                    </f:for>
+                </f:if>
+            </div>
+        </div>
+    </div>
+</f:section>

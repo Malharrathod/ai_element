@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+    <file source-language="en" datatype="plaintext" original="messages" date="2026-02-11UTC04:37:580">
+        <header>
+            <authorName>Malhar</authorName>
+            <authorEmail>rathodm1996@gmail.com</authorEmail>
+        </header>
+        <body>
+            <trans-unit id="button.createWithAi">
+                <source>Create element with AI</source>
+            </trans-unit>
+            <trans-unit id="message.missingApiKey">
+                <source>Please add your OpenAI or Gemini API key in Extension Configuration before using AI element generation.</source>
+            </trans-unit>
+            <trans-unit id="modal.field.elementName.label">
+                <source>Element Name</source>
+            </trans-unit>
+            <trans-unit id="modal.field.elementName.placeholder">
+                <source>e.g. Hero Banner, FAQ Block</source>
+            </trans-unit>
+            <trans-unit id="modal.field.elementDescription.label">
+                <source>Element Description</source>
+            </trans-unit>
+            <trans-unit id="modal.field.elementDescription.placeholder">
+                <source>Short description of what this element should do</source>
+            </trans-unit>
+            <trans-unit id="modal.field.aiPrompt.label">
+                <source>AI Prompt To create Element</source>
+            </trans-unit>
+            <trans-unit id="modal.field.aiPrompt.placeholder">
+                <source>Describe exactly what AI should generate for this element. Example: Create a responsive hero element with heading, subheading, CTA button, background image support, and accessibility-friendly markup.</source>
+            </trans-unit>
+            <trans-unit id="modal.field.aiPrompt.help">
+                <source>This prompt is used by AI to generate your element.</source>
+            </trans-unit>
+            <trans-unit id="modal.field.designImage.label">
+                <source>Design Reference Image (optional)</source>
+            </trans-unit>
+            <trans-unit id="modal.field.designImage.help">
+                <source>Upload PNG, JPG, or WEBP. Max size: 5MB.</source>
+            </trans-unit>
+            <trans-unit id="modal.loading.heading">
+                <source>Generating AI element...</source>
+            </trans-unit>
+            <trans-unit id="modal.loading.description">
+                <source>Please wait while we prepare your element setup.</source>
+            </trans-unit>
+            <trans-unit id="notification.aiRequestFailed.title">
+                <source>AI request failed</source>
+            </trans-unit>
+            <trans-unit id="notification.aiRequestFailed.message">
+                <source>We couldn’t get a response from the AI API. Please try creating the element again.</source>
+            </trans-unit>
+            <trans-unit id="notification.requiredFields.title">
+                <source>Missing required fields</source>
+            </trans-unit>
+            <trans-unit id="notification.invalidDesignImage.title">
+                <source>Invalid design image</source>
+            </trans-unit>
+            <trans-unit id="notification.elementCreated.title">
+                <source>AI element created</source>
+            </trans-unit>
+            <trans-unit id="notification.elementCreated.message">
+                <source>Element files were created successfully.</source>
+            </trans-unit>
+            <trans-unit id="notification.manualActivationRequired.title">
+                <source>Manual activation required</source>
+            </trans-unit>
+            <trans-unit id="notification.apiKeyRequired.title">
+                <source>API key required</source>
+            </trans-unit>
+            <trans-unit id="validation.requiredFields">
+                <source>Element Name and AI Prompt To create Element are required.</source>
+            </trans-unit>
+            <trans-unit id="message.elementNameInvalid">
+                <source>Element name does not contain valid characters.</source>
+            </trans-unit>
+            <trans-unit id="message.validationUnavailable">
+                <source>AI specification validation is currently unavailable. Please try again.</source>
+            </trans-unit>
+            <trans-unit id="message.invalidJsonSpecification">
+                <source>AI returned invalid JSON specification: {details}</source>
+            </trans-unit>
+            <trans-unit id="message.noFilesGenerated">
+                <source>No files were generated from the validated AI specification.</source>
+            </trans-unit>
+            <trans-unit id="message.manualActivationRequired">
+                <source>Please activate the ai_element_sitepackage extension manually. The new element will appear in the AI Elements tab after activation.</source>
+            </trans-unit>
+            <trans-unit id="message.elementCreatedActivationRequired">
+                <source>Element created successfully. Please activate the ai_element_sitepackage extension manually. The new element will appear in the AI Elements tab after activation.</source>
+            </trans-unit>
+            <trans-unit id="message.elementGeneratedSuccess">
+                <source>AI element generated successfully in ai_element_sitepackage.</source>
+            </trans-unit>
+            <trans-unit id="error.generatorRouteMissing">
+                <source>Generator route URL is missing.</source>
+            </trans-unit>
+            <trans-unit id="error.designImage.uploadFailed">
+                <source>Design image upload failed. Please try again.</source>
+            </trans-unit>
+            <trans-unit id="error.designImage.invalidType">
+                <source>Design image must be PNG, JPG, or WEBP.</source>
+            </trans-unit>
+            <trans-unit id="error.designImage.invalidSize">
+                <source>Design image must be 5MB or smaller.</source>
+            </trans-unit>
+            <trans-unit id="error.designImage.empty">
+                <source>Uploaded design image is empty.</source>
+            </trans-unit>
+            <trans-unit id="error.identifierNotUnique">
+                <source>Unable to resolve a unique element identifier. Please try a different name.</source>
+            </trans-unit>
+            <trans-unit id="error.specClient.invalidJson">
+                <source>AI returned invalid JSON specification. Please refine your prompt and try again.</source>
+            </trans-unit>
+            <trans-unit id="error.specClient.openAiKeyMissing">
+                <source>OpenAI API key missing. Add it in Extension Configuration or set AI_ELEMENT_OPENAI_API_KEY.</source>
+            </trans-unit>
+            <trans-unit id="error.specClient.openAiUnauthorized">
+                <source>OpenAI API key is invalid or unauthorized. Please update it in Extension Configuration.</source>
+            </trans-unit>
+            <trans-unit id="error.specClient.openAiImageUnsupported">
+                <source>OpenAI model does not support image reference for this request. Configure an image-capable model.</source>
+            </trans-unit>
+            <trans-unit id="error.specClient.openAiRequestFailed">
+                <source>OpenAI API request failed (HTTP {statusCode}).{details}</source>
+            </trans-unit>
+            <trans-unit id="error.specClient.openAiEmptyResponse">
+                <source>OpenAI response did not contain usable JSON specification.</source>
+            </trans-unit>
+            <trans-unit id="error.specClient.geminiKeyMissing">
+                <source>Gemini API key missing. Add it in Extension Configuration or set AI_ELEMENT_GEMINI_API_KEY.</source>
+            </trans-unit>
+            <trans-unit id="error.specClient.geminiUnauthorized">
+                <source>Gemini API key is invalid or unauthorized. Please update it in Extension Configuration.</source>
+            </trans-unit>
+            <trans-unit id="error.specClient.geminiImageUnsupported">
+                <source>Gemini model does not support image reference for this request. Configure an image-capable model.</source>
+            </trans-unit>
+            <trans-unit id="error.specClient.geminiRequestFailed">
+                <source>Gemini API request failed (HTTP {statusCode}).{details}</source>
+            </trans-unit>
+            <trans-unit id="error.specClient.geminiEmptyResponse">
+                <source>Gemini response did not contain usable JSON specification.</source>
+            </trans-unit>
+            <trans-unit id="error.validator.schemaMissing">
+                <source>AI element schema file is missing.</source>
+            </trans-unit>
+            <trans-unit id="error.validator.schemaInvalid">
+                <source>AI element schema is invalid.</source>
+            </trans-unit>
+            <trans-unit id="validation.schema.type">
+                <source>{path} must be of type {type}.</source>
+            </trans-unit>
+            <trans-unit id="validation.schema.enum">
+                <source>{path} must be one of: {values}.</source>
+            </trans-unit>
+            <trans-unit id="validation.schema.minLength">
+                <source>{path} must have at least {min} characters.</source>
+            </trans-unit>
+            <trans-unit id="validation.schema.maxLength">
+                <source>{path} must have at most {max} characters.</source>
+            </trans-unit>
+            <trans-unit id="validation.schema.minItems">
+                <source>{path} must contain at least {min} items.</source>
+            </trans-unit>
+            <trans-unit id="validation.schema.maxItems">
+                <source>{path} must contain at most {max} items.</source>
+            </trans-unit>
+            <trans-unit id="validation.schema.required">
+                <source>{path}.{field} is required.</source>
+            </trans-unit>
+            <trans-unit id="validation.schema.notAllowed">
+                <source>{path}.{field} is not allowed.</source>
+            </trans-unit>
+            <trans-unit id="validation.design.modeRequiresImage">
+                <source>$.design.mode must be "image_reference" when a design image is uploaded.</source>
+            </trans-unit>
+            <trans-unit id="validation.design.modeWithoutImage">
+                <source>$.design.mode cannot be "image_reference" without an uploaded design image.</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.nameUnique">
+                <source>$.fields[{index}].name must be unique.</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.dbColumnRequired">
+                <source>$.fields[{index}].dbColumn is required when storage=custom.</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.dbColumnPrefix">
+                <source>$.fields[{index}].dbColumn must start with "tx_aielement_".</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.dbColumnUnique">
+                <source>$.fields[{index}].dbColumn must be unique.</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.maxItemsMin">
+                <source>$.fields[{index}].maxItems must be &gt;= 1.</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.minItemsGreaterThanMax">
+                <source>$.fields[{index}].minItems cannot be greater than maxItems.</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.collectionMode">
+                <source>$.fields[{index}].collectionMode must be "single" or "gallery".</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.galleryOnlyForAssets">
+                <source>$.fields[{index}].collectionMode="gallery" is allowed only for core assets.</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.singleMaxItems">
+                <source>$.fields[{index}] with collectionMode="single" must have maxItems=1.</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.inlineStorage">
+                <source>$.fields[{index}].type="inline" requires storage="custom".</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.inlineItemFieldsRequired">
+                <source>$.fields[{index}].itemFields is required for type="inline".</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.inlineItemObject">
+                <source>$.fields[{fieldIndex}].itemFields[{itemIndex}] must be an object.</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.inlineItemRequires">
+                <source>$.fields[{fieldIndex}].itemFields[{itemIndex}] requires name, type, label.</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.inlineItemNameUnique">
+                <source>$.fields[{fieldIndex}].itemFields[{itemIndex}].name must be unique.</source>
+            </trans-unit>
+            <trans-unit id="validation.fields.inlineItemTypeUnsupported">
+                <source>$.fields[{fieldIndex}].itemFields[{itemIndex}].type is not supported.</source>
+            </trans-unit>
+            <trans-unit id="validation.bindings.mustStartWithField">
+                <source>$.bindings.{bindKey} must start with "field:".</source>
+            </trans-unit>
+            <trans-unit id="validation.bindings.emptyFieldReference">
+                <source>$.bindings.{bindKey} has empty field reference.</source>
+            </trans-unit>
+            <trans-unit id="validation.bindings.undefinedField">
+                <source>$.bindings.{bindKey} references undefined field "{fieldRef}".</source>
+            </trans-unit>
+            <trans-unit id="validation.template.noScript">
+                <source>$.template.html must not contain &lt;script&gt; tags.</source>
+            </trans-unit>
+            <trans-unit id="validation.template.noInlineHandlers">
+                <source>$.template.html must not contain inline event handlers.</source>
+            </trans-unit>
+            <trans-unit id="validation.template.noJavascriptUrls">
+                <source>$.template.html must not contain javascript: URLs.</source>
+            </trans-unit>
+            <trans-unit id="validation.template.noCssImport">
+                <source>$.template.css must not contain @import.</source>
+            </trans-unit>
+            <trans-unit id="validation.template.noCssJavascriptUrls">
+                <source>$.template.css must not contain javascript: URLs.</source>
+            </trans-unit>
+            <trans-unit id="validation.template.unsafeJs">
+                <source>$.template.js contains unsafe JavaScript patterns.</source>
+            </trans-unit>
+            <trans-unit id="validation.template.jsRequired">
+                <source>$.design.jsRequired=true requires non-empty $.template.js.</source>
+            </trans-unit>
+            <trans-unit id="validation.template.jsMustBeEmpty">
+                <source>$.design.jsRequired=false requires empty $.template.js.</source>
+            </trans-unit>
+            <trans-unit id="message.extensionAlreadyActive">
+                <source>Extension already active.</source>
+            </trans-unit>
+            <trans-unit id="message.extensionActivatedSuccess">
+                <source>Extension activated successfully.</source>
+            </trans-unit>
+            <trans-unit id="message.extensionActivationComposer">
+                <source>The extension "{extensionKey}" was generated but could not be activated automatically in Composer mode. Register the package in root composer first: "composer require malhar/ai-element-sitepackage:@dev --no-interaction", then run "composer dumpautoload" and "vendor/bin/typo3 extension:setup".{technicalReason}</source>
+            </trans-unit>
+            <trans-unit id="message.extensionActivationManual">
+                <source>The extension "{extensionKey}" was generated but could not be activated automatically. Activate it in Admin Tools &gt; Extensions or via CLI.{technicalReason}</source>
+            </trans-unit>
+            <trans-unit id="message.technicalReason">
+                <source> Technical reason: {reason}</source>
+            </trans-unit>
+            <trans-unit id="backend_layout.default">
+                <source>Default</source>
+            </trans-unit>
+            <trans-unit id="backend_layout.column.stage">
+                <source>Stage</source>
+            </trans-unit>
+            <trans-unit id="backend_layout.column.normal">
+                <source>Normal</source>
+            </trans-unit>
+            <trans-unit id="backend_layout.column.right">
+                <source>Right</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

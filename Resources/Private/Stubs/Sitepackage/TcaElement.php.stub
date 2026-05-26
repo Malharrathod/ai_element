@@ -1,0 +1,27 @@
+<?php
+
+defined('TYPO3') or die();
+
+return [
+    '__ai_registration' => [
+        'label' => 'LLL:EXT:ai_element_sitepackage/Resources/Private/Language/locallang_db.xlf:tt_content.CType.{{CTYPE}}',
+        'description' => 'LLL:EXT:ai_element_sitepackage/Resources/Private/Language/locallang_db.xlf:tt_content.CType.{{CTYPE}}.description',
+        'value' => '{{CTYPE}}',
+        'icon' => '{{ICON_IDENTIFIER}}',
+        'group' => '{{CTYPE_GROUP}}',
+    ],
+    'columns' => [
+{{CUSTOM_COLUMNS}}
+    ],
+    'ctrl' => [
+        'typeicon_classes' => [
+            '{{CTYPE}}' => '{{ICON_IDENTIFIER}}',
+        ],
+    ],
+    'types' => [
+        '{{CTYPE}}' => [
+            'showitem' => '{{SHOWITEM}}',
+            'columnsOverrides' => {{COLUMNS_OVERRIDES}},
+        ],
+    ],
+];

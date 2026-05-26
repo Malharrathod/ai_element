@@ -1,0 +1,7 @@
+<f:layout name="Default" />
+
+<f:section name="Main">
+  <div class="ce-{{IDENTIFIER}} card border-0 shadow-sm p-4">
+{{BODY}}
+  </div>
+</f:section>

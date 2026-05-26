@@ -1,0 +1,6 @@
+tt_content.{{CTYPE}} =< lib.contentElement
+tt_content.{{CTYPE}} {
+  templateName = {{TEMPLATE_NAME}}
+  templateRootPaths.200 = EXT:ai_element_sitepackage/Resources/Private/Templates/ContentElements/
+{{DATA_PROCESSING_BLOCK}}
+}

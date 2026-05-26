@@ -1,0 +1,16 @@
+# Extension configuration for AI Element
+
+# cat=General; type=options[Openai=openai,Gemini=gemini]; label=Provider (openai|gemini)
+provider =
+
+# cat=Openai; type=string; label=OpenAI API Key
+openaiApiKey =
+
+# cat=Openai; type=string; label=OpenAI Model (optional)
+openaiModel =
+
+# cat=Gemini; type=string; label=Gemini API Key
+geminiApiKey =
+
+# cat=Gemini; type=string; label=Gemini Model (optional)
+geminiModel =
